@@ -1,29 +1,29 @@
-# The formula of grick v0.1.5, written by scripts/formula.sh of grick's
+# The formula of grick v0.1.6, written by scripts/formula.sh of grick's
 # repository for each release: a change by hand goes at the next one.
 class Grick < Formula
   desc "CLI of Grick, a GPU marketplace for batch jobs"
   homepage "https://grick.dev"
-  version "0.1.5"
+  version "0.1.6"
 
   on_macos do
     on_arm do
-      url "https://github.com/grick-dev/homebrew-tap/releases/download/v0.1.5/grick-darwin-arm64"
-      sha256 "5c12922d2037b7a2fc0dff1f3e83780399a16dd1d422f7534660199ff025bd57"
+      url "https://github.com/grick-dev/homebrew-tap/releases/download/v0.1.6/grick-darwin-arm64"
+      sha256 "0e73f05d46b5a11ffccc7fea32f746d2c74ec41b803565ef7137446b0dda398e"
     end
     on_intel do
-      url "https://github.com/grick-dev/homebrew-tap/releases/download/v0.1.5/grick-darwin-amd64"
-      sha256 "f89686eb073455aedf869506a9df4f3b18509d84e4b9585db0470336f9495576"
+      url "https://github.com/grick-dev/homebrew-tap/releases/download/v0.1.6/grick-darwin-amd64"
+      sha256 "34b909239b61e8c49c9001c84834a2366dd06e514825bd1b544b91cfab702017"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/grick-dev/homebrew-tap/releases/download/v0.1.5/grick-linux-arm64"
-      sha256 "6f641591a0a6d2ce44ebe5ac94f23e2daf739d4d537a406f602a50a7f7785998"
+      url "https://github.com/grick-dev/homebrew-tap/releases/download/v0.1.6/grick-linux-arm64"
+      sha256 "6b9ed2022cb0db2da0c54fc6fddfd98a9680f28839bf11f49ac0bdbef8263f1b"
     end
     on_intel do
-      url "https://github.com/grick-dev/homebrew-tap/releases/download/v0.1.5/grick-linux-amd64"
-      sha256 "acc33192b911765299d550a3e9b7cf2510a8dda91b9421843bb5fd1691631ec4"
+      url "https://github.com/grick-dev/homebrew-tap/releases/download/v0.1.6/grick-linux-amd64"
+      sha256 "8e80249ddac1a77845b49f72e79d163dc99b461a04fb7841e661a17d2a63c6e9"
     end
   end
 
